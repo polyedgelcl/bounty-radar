@@ -45,4 +45,4 @@ MIT.
 
 ## Support this
 
-If this saved you time, tips welcome — wallet address TBD (check back or open an issue).
+If this saved you time, tips welcome: `0x1b5C838E31170114FC56ae4dABDd413486807965` (ETH/EVM chains).
